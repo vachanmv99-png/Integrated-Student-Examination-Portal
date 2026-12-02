@@ -7,7 +7,7 @@ export async function fetchStudents() {
   }
 
   const snapshot = await getDocs(
-    collection(firestore, 'students')
+    collection(firestore, 'departmentStudents')
   );
 
   return snapshot.docs.map((document) => ({

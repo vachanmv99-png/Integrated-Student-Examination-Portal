@@ -204,6 +204,7 @@ const payments = repo.payments();
 
 const [students, setStudents] = useState<any[]>([]);
 const [dataError, setDataError] = useState('');
+const [studentSearch, setStudentSearch] = useState('');
 
 useEffect(() => {
   fetchStudents()
@@ -268,22 +269,20 @@ useEffect(() => {
         <th>USN</th>
         <th>Student Name</th>
         <th>Branch</th>
+        <th>Academic Year</th>
         <th>Semester</th>
-        <th>Attendance</th>
-        <th>Total Marks</th>
-        <th>Result</th>
+        <th>Section</th>
       </tr>
     </thead>
     <tbody>
       {students.map((student) => (
         <tr key={student.usn || student.id}>
           <td>{student.usn}</td>
-          <td>{student.fullName}</td>
+          <td>{student.studentName}</td>
           <td>{student.branch}</td>
+          <td>{student.academicYear}</td>
           <td>{student.semester}</td>
-          <td>{student.attendance}%</td>
-          <td>{student.totalMarks}</td>
-          <td>{student.result}</td>
+          <td>{student.section}</td>
         </tr>
       ))}
     </tbody>

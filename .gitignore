@@ -6,5 +6,6 @@ dist/
 build/
 serviceAccountKey.json
 *service-account*.json
+.env
 *.zip
 *.tsbuildinfo
